@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f183272568e6f94382e3b59c0de76cd, type: 3}
+  m_Name: Shine.project
+  m_EditorClassIdentifier: 
+  chapterDataList:
+  - chapterName: Boot
+    scenarioDir: {fileID: 102900000, guid: 889c8424081c89e4095324a59109a937, type: 3}
+    excelList: []
+  scenarios: {fileID: 11400000, guid: b4f4d3ccd2dcfd3438957f0d621cbe9d, type: 2}
+  enableCommentOutOnImport: 1
+  scenarioFileReaderSettings:
+  - {fileID: 11400000, guid: 835df16f6665b3c46acf816ef551b860, type: 2}
+  - {fileID: 11400000, guid: d7406074792e45745afc67e83d3a45d2, type: 2}
+  resourceDir: {fileID: 0}
+  checkExt: 0
+  customProjectSetting: {fileID: 11400000, guid: 527616a0854ccfa468eb6ae016fb5291, type: 2}
+  customImportSpriteFolders:
+  - {fileID: 102900000, guid: 534251ba2014e8f4ca94cd2e24f9cac9, type: 3}
+  - {fileID: 102900000, guid: 702c3eaeb0566834ea96890108eb0096, type: 3}
+  - {fileID: 102900000, guid: 9d810a4ba2a071f44ab165781e3112fa, type: 3}
+  - {fileID: 102900000, guid: 2f47ba6613afd6f48a45de5b2c3709d5, type: 3}
+  - {fileID: 102900000, guid: a5831ed4b51cb9b46a0facbd9f3e215d, type: 3}
+  customImportAudioFolders:
+  - {fileID: 102900000, guid: 519c31be8d7e66640978e1c82dc7fa0f, type: 3}
+  - {fileID: 102900000, guid: a23da80f0ffc17844be4f1940c837193, type: 3}
+  - {fileID: 102900000, guid: e62f1de49bfe9f144bb143bc3d5ee1f0, type: 3}
+  - {fileID: 102900000, guid: 45529746b0a394b4b83357480fef21b7, type: 3}
+  quickImportType: 0
+  parseFormula: 0
+  parseNumreic: 0
+  checkWhiteSpace: 1
+  checkWaitType: 0
+  checkWhiteSpaceEndOfCell: 1
+  checkTextCount: 1
+  checkTextCountAllLanguage: 0
+  autoImportType: 1
+  checkBlankRowCountOnImport: 1000
+  checkColumnCountOnImport: 500
